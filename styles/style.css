@@ -1,0 +1,9 @@
+container{
+    height: 100vh;
+    background-color: blue;
+}
+hamburge {
+    height: 2px;
+    width: 100px;
+    background-color: white;
+}
